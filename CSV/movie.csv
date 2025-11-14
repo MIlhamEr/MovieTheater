@@ -1,0 +1,101 @@
+movie_id,title,genre,duration,rating,director
+rrM-77,"Maiden Heist, The",Comedy|Crime,90,1.0,John Carpenter
+yua-40,History of Postwar Japan as Told by a Bar Hostess ,Documentary,90,1.0,Paul Thomas Anderson
+ysi-59,Dots,Animation,90,1.0,Robert Rodriguez
+qoW-81,Beauty and the Beast (Beauty and the Beasts: A Dar,Fantasy,90,1.0,Wes Anderson
+GfH-02,Cool Air,Horror,90,1.0,Lars von Trier
+xCZ-94,Jekyll + Hyde,Horror|Thriller,90,1.0,Ron Howard
+sqI-34,Lethal Weapon,Action|Comedy|Crime|Drama,90,1.0,Ken Loach
+vkP-48,"Subject Was Roses, The",Drama,90,1.0,Clint Eastwood
+wtx-41,Infinity,Drama,90,1.0,David Fincher
+UJt-03,St. George Shoots the Dragon (Sveti Georgije ubiva,Drama|War,90,1.1,Joel Schumacher
+VNM-60,"Code, The",Documentary,90,1.1,Paul Thomas Anderson
+EpY-31,Last Days,Drama,90,1.6,Greta Gerwig
+ZSh-34,Hitler's Stealth Fighter,Documentary,90,1.8,Taika Waititi
+Zrg-41,Video Games: The Movie,Documentary,90,1.8,Wes Anderson
+Clc-93,Snitch,Action|Drama|Thriller,90,1.9,Joel Schumacher
+qKh-53,The Identical,Drama,90,2.0,Ron Howard
+iPl-92,Mr Reliable,(no genres listed),90,2.1,Akira Kurosawa
+hRW-90,"To Wong Foo, Thanks for Everything! Julie Newmar",Comedy,91,2.3,David Fincher
+rFY-34,Forget Paris,Comedy|Romance,91,2.3,Tim Burton
+UQk-06,Witch Hunt,Documentary,95,2.5,J.J. Abrams
+Aen-52,Dinner with Friends,Comedy|Drama,97,2.6,Bong Joon-ho
+KzT-35,Turbo,Adventure|Animation|Children|Comedy|Fantasy,97,2.6,Francis Ford Coppola
+RuV-27,Killing Us Softly 4: Advertising's Image of Women,Documentary,96,2.6,Bong Joon-ho
+swI-70,American Dream,Documentary,99,2.7,Clint Eastwood
+FHx-59,Games of Love and Chance (L'esquive),Drama|Romance,98,2.7,J.J. Abrams
+Irq-22,Touki Bouki,Drama,98,2.7,Baz Luhrmann
+cLF-04,Child Bride,Drama,101,2.9,Richard Linklater
+Bpu-03,The Rebel,Action|Crime|Drama|Thriller,102,2.9,John Carpenter
+xkp-11,"Great Escape, The",Action|Adventure|Drama|War,104,3.0,Guillermo del Toro
+BJE-03,"Private Life of Don Juan, The",Comedy|Drama|Romance,110,3.4,Alfred Hitchcock
+WrG-51,Quest for Camelot,Adventure|Animation|Children|Fantasy|Musical,109,3.4,Francis Ford Coppola
+QBf-77,"Frogmen, The",Adventure|Drama|War,110,3.4,Pedro Almodóvar
+WJg-66,Woman in the Moon (By Rocket to the Moon) (Frau im,Comedy|Drama|Romance|Sci-Fi,111,3.5,Hayao Miyazaki
+Gss-58,Angel Eyes,Romance|Thriller,113,3.6,Guy Ritchie
+kDi-75,Fixed Bayonets!,Drama|War,113,3.6,Christopher Nolan
+qRC-31,Blackboards (Takhté Siah),Drama,113,3.6,James Cameron
+KSQ-51,Train of Shadows (Tren de sombras),Drama,116,3.7,Christopher Nolan
+mMd-84,In Eagle Shadow Fist (Ding tian li di) (Fist of An,Action|Drama|War,119,4.0,Pedro Almodóvar
+rXH-28,Escape Plan,Action|Mystery|Thriller,121,4.0,Jean-Luc Godard
+OAB-72,"Master and Margaret, The (Il maestro e Margherita)",Drama|Fantasy|Romance,121,4.1,Baz Luhrmann
+sCZ-62,Everything Will Be Fine,Drama|Thriller,122,4.1,Sofia Coppola
+XeY-00,"Misérables, Les",Drama|Romance,122,4.1,Woody Allen
+CIl-98,"Stockholm, Pennsylvania",Drama|Thriller,123,4.2,Ang Lee
+QvV-01,We Were Soldiers,Action|Drama|War,123,4.2,Robert Zemeckis
+xwi-78,"Gamers, The: Dorkness Rising",Action|Adventure|Comedy|Fantasy,124,4.3,Oliver Stone
+Bnb-34,Family Way,Comedy|Romance,125,4.3,John Woo
+yMB-07,Monster in the Closet,Comedy|Horror,127,4.4,Bryan Singer
+zfD-29,House at the End of the Street,Horror|Thriller,129,4.5,Oliver Stone
+ZXT-22,"Boogie (Boogie, el aceitoso)",Action|Animation|Crime,131,4.6,Robert Zemeckis
+CYS-21,Good Will Hunting,Drama|Romance,131,4.7,Denis Villeneuve
+NPU-66,Chicago Cab (a.k.a. Hellcab),Comedy|Drama,136,4.9,Coen Brothers
+kqP-88,"Point, The",Animation|Children|Fantasy|Musical,136,4.9,Patty Jenkins
+JoW-15,Wedding Daze,Comedy|Romance,136,4.9,Quentin Tarantino
+ieM-09,Come Live with Me,Comedy|Romance,135,4.9,Steven Spielberg
+QYJ-25,Off Beat,Comedy|Romance,163,5.0,Woody Allen
+ugZ-76,Can't Help Singing,Musical|Western,163,5.0,Sam Mendes
+WYr-00,Cranford,Drama,141,5.0,Tim Burton
+MAN-07,"Hireling, The",Drama,159,5.0,M. Night Shyamalan
+FXW-48,Space Jam,Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi,150,5.0,Peter Jackson
+VTq-29,Extracted,Drama|Sci-Fi,188,5.0,Stanley Kubrick
+HFZ-50,A Pistol For Ringo,Action|Drama|Western,153,5.0,Mel Gibson
+CSW-06,As We Were Dreaming,(no genres listed),164,5.0,Bryan Singer
+Bji-75,G.O.R.A.,Adventure|Comedy|Sci-Fi,173,5.0,Lars von Trier
+xOZ-03,New Rose Hotel,Action|Drama,151,5.0,George Lucas
+Bay-85,Move (3 Zimmer/Küche/Bad),Comedy|Drama,192,5.0,Ken Loach
+xYf-77,Godzilla vs. Megaguirus (Gojira tai Megagirasu: Jî,Action|Sci-Fi,188,5.0,Martin Scorsese
+VHc-79,Miss Sweden (Fröken Sverige),Drama,150,5.0,Ridley Scott
+MyE-35,November,Drama|Mystery,165,5.0,John Woo
+zKv-11,"Four Times, The (Le Quattro Volte)",Drama,153,5.0,Sofia Coppola
+Whs-15,Drugstore Cowboy,Crime|Drama,149,5.0,Hayao Miyazaki
+Jid-63,"Prestige, The",Drama|Mystery|Sci-Fi|Thriller,159,5.0,Taika Waititi
+NCk-30,"Story of Floating Weeds, A (Ukikusa monogatari)",Drama,158,5.0,Greta Gerwig
+VOX-08,Beyond the Rocks,Drama|Romance,149,5.0,Denis Villeneuve
+qwO-56,Miss Firecracker,Comedy,176,5.0,Jean-Luc Godard
+WKU-19,Dhoom,Action|Crime|Musical|Romance,173,5.0,Guillermo del Toro
+Kwx-04,Asterix and the Vikings (Astérix et les Vikings),Adventure|Animation|Children|Comedy|Fantasy,181,5.0,James Cameron
+okQ-62,Joe + Belle,Comedy|Crime|Drama|Romance,166,5.0,Michael Bay
+LDy-26,300 Miles to Heaven (300 Mil do Nieba),Drama,172,5.0,Spike Lee
+Nyh-37,McCabe & Mrs. Miller,Drama|Western,156,5.0,Kathryn Bigelow
+Nob-69,Frozen,Drama,137,5.0,Mel Gibson
+fSd-48,Albuquerque,Romance|Western,142,5.0,Sam Mendes
+Sun-07,"Confessor, The (a.k.a. The Good Shepherd)",Drama|Thriller,164,5.0,Coen Brothers
+ZTW-25,"Veronika Voss (Sehnsucht der Veronika Voss, Die)",Drama,154,5.0,Martin Scorsese
+etU-09,"Last Trapper, The (Le dernier trappeur)",Adventure|Documentary,198,5.0,Guy Ritchie
+Jok-70,Even Cowgirls Get the Blues,Comedy|Romance,147,5.0,Stanley Kubrick
+Xzk-72,That Certain Summer,Drama,148,5.0,Spike Lee
+bNg-65,Mad Bastards,Drama,211,5.0,Kathryn Bigelow
+qFo-39,The Boogens,Horror,146,5.0,Peter Jackson
+dGn-79,Focus,Comedy|Crime|Drama|Romance,138,5.0,Steven Spielberg
+NfL-07,I Saw the Devil (Akmareul boatda),Crime|Thriller,162,5.0,Alfred Hitchcock
+jRB-85,Traitor,Crime|Drama|Thriller,139,5.0,Ang Lee
+JrB-07,"Family Man, The",Comedy|Drama|Romance,183,5.0,Patty Jenkins
+hFi-99,Cradle Will Rock,Drama,199,5.0,Michael Bay
+Utq-29,Into the Arms of Strangers: Stories of the Kindert,Documentary,152,5.0,Robert Rodriguez
+fpI-41,No Logo,Documentary,143,5.0,George Lucas
+FjG-12,"Lady is Willing, The",Comedy|Drama|Romance,137,5.0,M. Night Shyamalan
+lwJ-17,Steam of Life (Miesten vuoro),Documentary,152,5.0,Ridley Scott
+eTU-46,Isadora,Drama,150,5.0,Akira Kurosawa
+UZB-94,"Golden Age, The (Âge d'Or, L')",Comedy|Drama|Romance,152,5.0,Richard Linklater
+ncR-03,Miss Castaway and the Island Girls,Adventure|Comedy|Fantasy,141,5.0,Quentin Tarantino
